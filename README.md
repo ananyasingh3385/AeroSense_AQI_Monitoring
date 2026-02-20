@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 AeroSense: Air Quality Intelligence System
 🌍 Project Overview
 AeroSense is an advanced IoT-based air quality monitoring and prediction system that leverages machine learning algorithms to classify air quality into three color-coded categories: Green (Good), Yellow (Moderate), and Red (Unhealthy).
@@ -434,3 +435,7 @@ Test with demo values
 
 Project Status: ✅ Complete and Ready for Demonstration
 Last Updated: January 2026
+=======
+# AeroSense_AQI_Monitoring
+AeroSense AQI Monitoring is an open-source air quality monitoring distribution designed to collect, analyze, and visualize Air Quality Index (AQI) data in real-time. It integrates low-cost environmental sensors with microcontrollers and software components to measure key air pollutants, compute AQI values, and provide insights via dashboards.
+>>>>>>> b137c79481fc4b733050fce4194317a80a49fbed
