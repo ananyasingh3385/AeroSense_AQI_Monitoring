@@ -1,0 +1,34 @@
+{
+    "validation_accuracy": 0.5,
+    "training_accuracy": 0.8333333333333334,
+    "cv_mean": 0.9,
+    "cv_std": 0.20000000000000004,
+    "test_accuracy": 0.5,
+    "precision": 0.25,
+    "recall": 0.5,
+    "f1_score": 0.3333333333333333,
+    "confusion_matrix": [
+        [
+            0,
+            1
+        ],
+        [
+            0,
+            1
+        ]
+    ],
+    "feature_importance": [
+        {
+            "feature": "temperature",
+            "importance": 0.47058823529411764
+        },
+        {
+            "feature": "PM2.5",
+            "importance": 0.29411764705882354
+        },
+        {
+            "feature": "humidity",
+            "importance": 0.23529411764705882
+        }
+    ]
+}
